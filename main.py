@@ -1,4 +1,5 @@
 from database import create_tables
+from login import user_login, create_user_login
 
 
 def main():
@@ -10,10 +11,10 @@ def main():
         )
 
         if user_input == "1":
-            print("Opening Login function...")
+            user_login()
 
         elif user_input == "2":
-            print("Opening Register function...")
+            create_user_login()
         elif user_input == "3":
             print("Exiting the program...")
             break
