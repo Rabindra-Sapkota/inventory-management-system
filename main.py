@@ -1,6 +1,6 @@
 def main():
     while True:
-        user_input = input("Choose one of the options (1 -3):")
+        user_input = input("1. Login\n2. Register\n3. Exit\n\nChoose one of the options (1 -3):")
 
         if user_input == "1":
             print("Opening Login function...")
