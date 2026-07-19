@@ -1,0 +1,17 @@
+def main():
+    while True:
+        user_input = input("Choose one of the options (1 -3):")
+
+        if user_input == "1":
+            print("Opening Login function...")
+
+        elif user_input == "2":
+            print("Opening Register function...")
+        elif user_input == "3":
+            print("Exiting the program...")
+            break
+        else:
+            print("Invalid option. Please choose a valid option (1-3).")
+
+if __name__ == "__main__":
+    main()
